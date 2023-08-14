@@ -1,0 +1,5 @@
+feedparser
+pydub
+openai
+requests
+python-dotenv
